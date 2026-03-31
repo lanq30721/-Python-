@@ -1,0 +1,7 @@
+pandas
+requests
+openai
+jieba
+matplotlib
+numpy
+openpyxl
